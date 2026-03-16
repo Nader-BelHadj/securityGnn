@@ -118,7 +118,7 @@ labels = (df['Label'] != 'BENIGN').astype(int).values
                Lassaad Latrach and Ridha Ghayoula},
   title     = {Leveraging Local Invariants and Graph Neural Networks
                for Enhanced Anomaly Detection in Distributed Systems},
-  booktitle = {Proceedings of ICAART 2025},
+  booktitle = {Proceedings of ICAART 2026},
   year      = {2025},
   publisher = {SCITEPRESS}
 }
