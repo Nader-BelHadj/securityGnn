@@ -1,0 +1,113 @@
+{
+  "Breast Cancer (UCI)": {
+    "is_real_dataset": true,
+    "source": "REAL UCI DATA",
+    "n_samples": 569,
+    "n_features": 30,
+    "anomaly_ratio_pct": 37.3,
+    "AdaptInv_GNN": {
+      "prec_mean": 94.59,
+      "rec_mean": 91.56,
+      "f1_mean": 92.98,
+      "f1_ci95_lo": 90.52,
+      "f1_ci95_hi": 95.44,
+      "auc_mean": 98.5,
+      "f1_per_run": [
+        95.24,
+        93.44,
+        90.16,
+        85.93,
+        94.49,
+        90.62,
+        92.68,
+        93.55,
+        95.24,
+        98.44
+      ]
+    },
+    "GNN_Static": {
+      "f1_mean": 92.84,
+      "delta_pp": 0.13
+    },
+    "wilcoxon_vs_GNN_Static": {
+      "W": 23.0,
+      "p": 0.5
+    },
+    "top_feature": "mean texture",
+    "ablation_delta_no_inv": 0.13
+  },
+  "NSL-KDD-style": {
+    "is_real_dataset": false,
+    "source": "simulated from published stats",
+    "n_samples": 5000,
+    "n_features": 9,
+    "anomaly_ratio_pct": 46.0,
+    "AdaptInv_GNN": {
+      "prec_mean": 95.07,
+      "rec_mean": 98.3,
+      "f1_mean": 96.66,
+      "f1_ci95_lo": 96.09,
+      "f1_ci95_hi": 97.22,
+      "auc_mean": 99.22,
+      "f1_per_run": [
+        95.16,
+        97.56,
+        96.91,
+        96.93,
+        97.44,
+        95.9,
+        96.28,
+        96.93,
+        96.03,
+        97.42
+      ]
+    },
+    "GNN_Static": {
+      "f1_mean": 97.09,
+      "delta_pp": -0.44
+    },
+    "wilcoxon_vs_GNN_Static": {
+      "W": 4.0,
+      "p": 0.9951171875
+    },
+    "top_feature": "duration",
+    "ablation_delta_no_inv": -0.44
+  },
+  "Synthetic microsvcs": {
+    "is_real_dataset": false,
+    "source": "simulated from published stats",
+    "n_samples": 1000,
+    "n_features": 3,
+    "anomaly_ratio_pct": 10.0,
+    "AdaptInv_GNN": {
+      "prec_mean": 97.93,
+      "rec_mean": 85.67,
+      "f1_mean": 90.77,
+      "f1_ci95_lo": 84.96,
+      "f1_ci95_hi": 96.57,
+      "auc_mean": 99.86,
+      "f1_per_run": [
+        89.29,
+        94.74,
+        94.92,
+        69.57,
+        96.67,
+        94.92,
+        96.55,
+        93.33,
+        86.79,
+        90.91
+      ]
+    },
+    "GNN_Static": {
+      "f1_mean": 92.35,
+      "delta_pp": -1.58
+    },
+    "wilcoxon_vs_GNN_Static": {
+      "W": 17.0,
+      "p": 0.751953125
+    },
+    "top_feature": "success_rate",
+    "ablation_delta_no_inv": -1.58
+  }
+}

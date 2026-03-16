@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.aux
+*.log
+*.blg
+*.bbl
+*.out
+*.synctex.gz
+.ipynb_checkpoints/

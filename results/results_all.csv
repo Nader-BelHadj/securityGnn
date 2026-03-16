@@ -1,0 +1,13 @@
+Dataset,Model,Prec%,Rec%,F1%,F1_CI95_lo,F1_CI95_hi,AUC%
+Synthetic microservices,AdaptInv-GNN (ours),98.42,89.67,93.61,90.60,96.62,99.92
+Synthetic microservices,GNN Only,100.00,82.33,89.52,82.17,96.88,99.92
+Synthetic microservices,GNN+StaticThresh,98.42,89.67,93.61,90.60,96.62,99.92
+Synthetic microservices,Deep MLP,100.00,85.00,91.80,89.38,94.21,99.96
+CICIDS2017-style,AdaptInv-GNN (ours),94.28,94.11,94.19,93.64,94.73,99.36
+CICIDS2017-style,GNN Only,93.89,94.56,94.21,93.56,94.87,99.34
+CICIDS2017-style,GNN+StaticThresh,94.28,94.11,94.19,93.64,94.73,99.36
+CICIDS2017-style,Deep MLP,94.33,94.13,94.22,93.55,94.88,99.34
+UNSW-NB15-style,AdaptInv-GNN (ours),91.08,76.29,82.98,81.67,84.29,94.53
+UNSW-NB15-style,GNN Only,91.89,74.21,82.06,80.66,83.46,94.40
+UNSW-NB15-style,GNN+StaticThresh,91.08,76.29,82.98,81.67,84.29,94.53
+UNSW-NB15-style,Deep MLP,91.32,75.47,82.61,81.60,83.61,94.51

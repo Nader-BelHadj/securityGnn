@@ -1,0 +1,13 @@
+Dataset,Source,Model,Prec%,Rec%,F1%,F1_CI95_lo,F1_CI95_hi,AUC%
+Breast Cancer (UCI),REAL UCI DATA,AdaptInv-GNN (ours),94.59,91.56,92.98,90.52,95.44,98.50
+Breast Cancer (UCI),REAL UCI DATA,GNN Only,97.09,89.06,92.84,90.34,95.35,98.69
+Breast Cancer (UCI),REAL UCI DATA,GNN+StaticThresh,94.59,91.56,92.98,90.52,95.44,98.50
+Breast Cancer (UCI),REAL UCI DATA,Deep MLP,95.71,88.59,91.78,89.50,94.07,98.89
+NSL-KDD-style,simulated from published stats,AdaptInv-GNN (ours),95.07,98.30,96.66,96.09,97.22,99.22
+NSL-KDD-style,simulated from published stats,GNN Only,96.01,98.20,97.09,96.70,97.48,99.48
+NSL-KDD-style,simulated from published stats,GNN+StaticThresh,95.07,98.30,96.66,96.09,97.22,99.22
+NSL-KDD-style,simulated from published stats,Deep MLP,96.35,98.41,97.36,97.07,97.65,99.54
+Synthetic microsvcs,simulated from published stats,AdaptInv-GNN (ours),97.93,85.67,90.77,84.96,96.57,99.86
+Synthetic microsvcs,simulated from published stats,GNN Only,99.00,87.33,92.35,87.53,97.17,99.89
+Synthetic microsvcs,simulated from published stats,GNN+StaticThresh,97.93,85.67,90.77,84.96,96.57,99.86
+Synthetic microsvcs,simulated from published stats,Deep MLP,96.73,91.00,93.43,90.09,96.77,99.95
